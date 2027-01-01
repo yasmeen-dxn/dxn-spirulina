@@ -30,7 +30,7 @@ jobs:
             fi
           fi
           if [ -f index.html ]; then cp -f index.html site/; fi
-          cp -f og2.jpg site/; cp -f video-spirulina-morning.mp4 site/; cp -f poster-spirulina-morning.jpg site/; cp -f video-spirulina-green.mp4 site/; cp -f poster-spirulina-green.jpg site/
+          cp -f og2.jpg site/; cp -f video-spirulina-morning.mp4 site/; cp -f poster-spirulina-morning.jpg site/; cp -f video-spirulina-green.mp4 site/; cp -f poster-spirulina-green.jpg site/; cp -f video-spirulina-secret.mp4 site/; cp -f poster-spirulina-secret.jpg site/
           ls -la site
       - uses: actions/configure-pages@v5
         with:
